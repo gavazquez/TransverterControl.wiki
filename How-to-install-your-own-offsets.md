@@ -1,7 +1,6 @@
-1: Download and install the Arduino IDE from here: 
-https://downloads.arduino.cc/arduino-ide/arduino-ide_2.3.2_Windows_64bit.msi
+1: Download and install the Arduino IDE from [here](https://downloads.arduino.cc/arduino-ide/arduino-ide_2.3.2_Windows_64bit.msi)
 
-2: Once installed, open the Arduino IDE and load the arduino ISP example
+2: Once installed, open the Arduino IDE and load the Arduino ISP example sketch
 
 ![image](https://github.com/gavazquez/TransverterControl/assets/12727761/53ecef20-ca32-4f65-a01b-878548eef759)
 
