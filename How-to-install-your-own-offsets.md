@@ -31,7 +31,7 @@ Paste the following line:
 
 ![image](https://github.com/gavazquez/TransverterControl/assets/12727761/e1ee18ac-4f28-49a8-a14f-dcace6a85ad5)
 
-6: Now connect the Attiny13 to the arduino using the following pinout and *turn off the transverter*:
+6: Now connect the Attiny13 to the arduino using the following pinout and **turn off the transverter**:
 
 ![image](https://github.com/gavazquez/TransverterControl/assets/12727761/5a25cfbc-e0dd-4f75-a342-faccbf2c8e6e)
 
@@ -41,7 +41,7 @@ If you connected everything fine, the board of the transverter should be powered
 
 ![image](https://github.com/gavazquez/TransverterControl/assets/12727761/b5e0b55b-2328-4a8f-9954-9bc0359ee68a)
 
-With this code the position 1 of the selector is a +o, the position 1 a +25 and position 3 a +50 offset.
+With this code the position 1 of the selector is a 0 offset (TX = RX), the position 1 a +25 offset and position 3 a +50 offset.
 
 8: Select the Attiny13 board
 
