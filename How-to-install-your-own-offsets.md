@@ -38,7 +38,7 @@ If you connected everything fine, the board of the transverter should be powered
 
 7: Now copy the code of the [attiny independent](https://github.com/gavazquez/TransverterControl/blob/main/Sketches/AttinyIndependent/AttinyIndependent.ino) sketch and paste it in the arduino IDE
 
-![image](https://github.com/gavazquez/TransverterControl/assets/12727761/0428f82c-6c9c-4079-bf76-e35d3384e2fe)
+![image](https://github.com/gavazquez/TransverterControl/assets/12727761/6560eb9c-85df-4be0-9d98-2ba1a9fbf893)
 
 With this code the position 1 of the selector is a 0 offset (TX = RX), the position 1 a +25 offset and position 3 a +50 offset.
 
