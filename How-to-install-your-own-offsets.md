@@ -14,7 +14,7 @@
 
 Check that everything goes fine and that the sketch is uploaded to your board:
 
-![image](https://github.com/gavazquez/TransverterControl/assets/12727761/6da39b23-64cf-4248-8d64-3d25b3503eb0)
+![image](https://github.com/gavazquez/TransverterControl/assets/12727761/c6f8f701-e447-4b16-9332-84a9d79bb842)
 
 4: At this point our Arduino is a programmer and it's capable of programming other Arduinos or Atmel chips like the one in the transverter
 
