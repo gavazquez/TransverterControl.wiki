@@ -22,13 +22,13 @@ Check that everything goes fine and that the sketch is uploaded to your board:
 
 ![image](https://github.com/gavazquez/TransverterControl/assets/12727761/9d4aa4e6-d24a-4415-9cfa-bdd7b498bb84)
 
-![image](https://github.com/gavazquez/TransverterControl/assets/12727761/68433afd-4798-4cbb-b44d-f817370c0812)
+![image](https://github.com/gavazquez/TransverterControl/assets/12727761/860f0a36-c2be-4998-9dbf-ba4515ca27e4)
 
-Paste the following line:
+Paste the following line and press OK:
 
 `https://mcudude.github.io/MicroCore/package_MCUdude_MicroCore_index.json`
 
-![image](https://github.com/gavazquez/TransverterControl/assets/12727761/8a987793-6c13-4132-be83-6a898f6ac1bf)
+![image](https://github.com/gavazquez/TransverterControl/assets/12727761/fb6a496a-e6a8-42fb-8a14-6538dac181b0)
 
 6: Now connect the Attiny13 to the arduino using the following pinout and **turn off the transverter**:
 
