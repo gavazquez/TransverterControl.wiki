@@ -28,7 +28,7 @@ Paste the following line:
 
 `https://mcudude.github.io/MicroCore/package_MCUdude_MicroCore_index.json`
 
-![image](https://github.com/gavazquez/TransverterControl/assets/12727761/e1ee18ac-4f28-49a8-a14f-dcace6a85ad5)
+![image](https://github.com/gavazquez/TransverterControl/assets/12727761/8a987793-6c13-4132-be83-6a898f6ac1bf)
 
 6: Now connect the Attiny13 to the arduino using the following pinout and **turn off the transverter**:
 
