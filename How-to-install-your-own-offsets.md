@@ -7,7 +7,7 @@ https://downloads.arduino.cc/arduino-ide/arduino-ide_2.3.2_Windows_64bit.msi
 
 3: Connect your Arduino UNO to your computer and upload the sketch
 
-![image](https://github.com/gavazquez/TransverterControl/assets/12727761/fd37022a-e7be-4ee9-940b-3772c082c014)
+![image](https://github.com/gavazquez/TransverterControl/assets/12727761/6d145bff-0351-4ed4-8c2c-45e409865a11)
 
 ![image](https://github.com/gavazquez/TransverterControl/assets/12727761/91d830a5-a12e-49d6-b196-3d20477c6df0)
 
