@@ -30,6 +30,30 @@ Paste the following line and press OK:
 
 ![image](https://github.com/gavazquez/TransverterControl/assets/12727761/fb6a496a-e6a8-42fb-8a14-6538dac181b0)
 
+Open the file `core_settings.h` located in: `C:\Users\{YourUsername}\AppData\Local\Arduino15\packages\MicroCore\hardware\avr\2.3.0\cores\microcore`
+
+Replace this lines:
+
+```
+#ifndef UART_TX_PIN
+  #define UART_TX_PIN B,0
+#endif
+#ifndef UART_RX_PIN
+  #define UART_RX_PIN B,1
+#endif
+```
+
+With:
+
+```
+#ifndef UART_TX_PIN
+  #define UART_TX_PIN B,1
+#endif
+#ifndef UART_RX_PIN
+  #define UART_RX_PIN B,0
+#endif
+```
+
 6: Now connect the Attiny13 to the arduino using the following pinout and **turn off the transverter**:
 
 ![image](https://github.com/gavazquez/TransverterControl/assets/12727761/5a25cfbc-e0dd-4f75-a342-faccbf2c8e6e)
